@@ -6,9 +6,7 @@
 
 ![Instant quote with 3D preview](docs/2-quote.png)
 
-**▶ Live demo:** _link_ · **🎬 Walkthrough video:** _link_
-
-> 🔒 Source code is private. **Available to prospective clients on request.** Message me on Upwork: _link_
+> 🔒 Source code is private. **Available to prospective clients on request.** Contact me through [Magdapio Technology Solutions on GitHub](https://github.com/magdapio-tech).
 
 ---
 
@@ -73,7 +71,7 @@ Sole developer: product design, UI/UX, 3D geometry processing, pricing engine, a
 ### Need something like this?
 
 I build custom quoting tools, calculators and business web apps, and can adapt this to your products and pricing (CNC, laser cutting, printing, signage, furniture…).
-**Hire me on Upwork:** _link_
+**Get in touch:** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
@@ -110,7 +108,7 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS · three.js · Vitest
 ### ご相談ください
 
 見積もりツール、計算ツール、業務用Webアプリを、御社の商品や価格体系に合わせて開発します（CNC加工、レーザー加工、印刷、看板、家具など）。
-**Upworkでのご依頼：** _link_
+**ご連絡はこちら：** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
